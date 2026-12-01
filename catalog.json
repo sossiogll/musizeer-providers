@@ -138,7 +138,7 @@
     {
       "name": "musicbrainz",
       "image": "ghcr.io/sossiogll/musizeer-provider-musicbrainz",
-      "digest": "sha256:d091f8e0083eda1d3a1dd02398de04fb24c34308e4f6b3c877995deb80a79740",
+      "digest": "sha256:06a535acc69f081f5e6d65257709a8229ce4ef292c1e0b93d292e49e4648745a",
       "provider_api_version": 6,
       "roles": [
         "metadata"
